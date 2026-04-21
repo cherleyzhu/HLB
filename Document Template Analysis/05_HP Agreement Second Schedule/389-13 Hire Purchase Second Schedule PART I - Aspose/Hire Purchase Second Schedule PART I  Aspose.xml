@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<gsp:scriptlet>if (DocExist == "Y"){</gsp:scriptlet>
+			<docT0>$docT0</docT0>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<AppRefNo>$AppRefNo</AppRefNo>
+		<ApprCount>$ApprCount</ApprCount>
+		<ApplicationDate>$ApplicationDate</ApplicationDate>
+		
+		<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+				<ApplicantList>
+					<FullName>$it.fullName</FullName>
+					<CustID1>$it.id1</CustID1>
+				</ApplicantList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<PrimaryCustMailAddrDtl>$PrimaryCustMailAddrDtl</PrimaryCustMailAddrDtl>
+		
+		<gsp:scriptlet>CollateralList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if(com.thetasp.coll.data.CollCollateral.TYPE_VEHICLE.equals(it.losaCollateral.comp_id.collCollateral.collType)){
+			</gsp:scriptlet>
+			<CollateralList>
+				<VehicleType>$it.losaCollateral.comp_id.collCollateral.vehicleType</VehicleType>
+				<Make>$it.Make</Make>
+				<Model>$it.losaCollateral.comp_id.collCollateral.modelDesc</Model>
+				<RegistrationNo>$it.losaCollateral.comp_id.collCollateral.registrationNo</RegistrationNo>
+				<PriApplicantHouseOfficeAddres>$PriApplicantHouseOfficeAddres</PriApplicantHouseOfficeAddres>
+			</CollateralList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<gsp:scriptlet>ApprovedFacilities.each { def facilityNo = "${it.losaFacility.facilityNo.toString()}" </gsp:scriptlet>
+			<gsp:scriptlet>if ("Y".equals(it.losaFacility.mainProdInd)){</gsp:scriptlet>
+				<FacilityList> 
+					<CashPrice>$it.CashPrice</CashPrice>
+					<Deposit>$it.Deposit</Deposit>
+					<CashPriceLessDeposit>$it.CashPriceLessDeposit</CashPriceLessDeposit>
+					<Freight>$it.Freight</Freight>
+					<RegistrationFee>$it.RegistrationFee</RegistrationFee>
+					<InsuranceAmount>$it.InsuranceAmount</InsuranceAmount>
+					<AnnualPercentageRate>$it.losaFacility.apr</AnnualPercentageRate>
+					<TotalTermCharges>$it.losaFacility.totalTermCharges</TotalTermCharges>
+					<ActualMargin>$it.ActualMargin</ActualMargin>
+					<BaseLendingRate>$it.BaseLendingRate</BaseLendingRate>
+					<ActualRate>$it.ActualRate</ActualRate>
+					<TotalBalancePayable>$it.TotalBalancePayable</TotalBalancePayable>
+					<TotalAmountPayable>$it.TotalAmountPayable</TotalAmountPayable>
+					<PriceDifference>$it.PriceDifference</PriceDifference>
+					<CurrFacDurationInMonth>$it.CurrFacDurationInMonth</CurrFacDurationInMonth>
+					<HighestInstalment>$it.losaFacility.highestInstalment</HighestInstalment>
+					<FinalInstalment>$it.losaFacility.lastInstalment</FinalInstalment>
+					<PurchaseFrom>$PurchaseFrom</PurchaseFrom>
+					<OrgCode>$OrgCode</OrgCode>
+					<CPR>$it.CPR</CPR>
+					<ERR>$it.ERR</ERR>
+					<IFR>$it.IFR</IFR>
+					<RateT>$it.RateT</RateT>
+					<BookBranchAddress>$BookBranchAddress</BookBranchAddress>
+					<ApplicationDate>$ApplicationDate</ApplicationDate>
+					<ApplicationDay>$ApplicationDay</ApplicationDay>
+					<ApplicationMonth>$ApplicationMonth</ApplicationMonth>
+					<ApplicationYear>$ApplicationYear</ApplicationYear>
+				</FacilityList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>

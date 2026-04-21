@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<AppRefNo>$AppRefNo</AppRefNo>
+		<SupersedeClause>$SupersedeClause</SupersedeClause>
+		<CpNo>$CpNo</CpNo>
+		<ApprovalDate>$ApprovalDate</ApprovalDate>
+		<DealerName>$DealerName</DealerName>
+		<BranchAddress>$BranchAddress</BranchAddress>
+		<BranchTel>$BranchTel</BranchTel>
+		<BranchFax>$BranchFax</BranchFax>
+		<HasGuarantors>$HasGuarantors</HasGuarantors>
+		
+		<gsp:scriptlet>CollateralList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if(com.thetasp.coll.data.CollCollateral.TYPE_VEHICLE.equals(it.losaCollateral.comp_id.collCollateral.collType)){
+			</gsp:scriptlet>
+				<CollateralList>
+					<OclNo>$OclNo</OclNo>
+					<VehicleType>$it.VehicleType</VehicleType>
+					<Make>$it.Make</Make>
+					<Model>$it.losaCollateral.comp_id.collCollateral.modelDesc</Model>
+					<EngineNo>$it.losaCollateral.comp_id.collCollateral.engineNo</EngineNo>
+					<ChassisNo>$it.losaCollateral.comp_id.collCollateral.chassisNo</ChassisNo>
+					<RegistrationNo>$it.losaCollateral.comp_id.collCollateral.registrationNo</RegistrationNo>
+					<ManufactureYear>$it.losaCollateral.comp_id.collCollateral.manufactureYear</ManufactureYear>
+					<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+						<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+							<ApplicantList>
+								<FullName>$it.fullName</FullName>
+							</ApplicantList>
+						<gsp:scriptlet>}</gsp:scriptlet>
+					<gsp:scriptlet>}</gsp:scriptlet>
+				</CollateralList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>		
+
+		<gsp:scriptlet>ApprovedFacilities.each { def facilityNo = "${it.losaFacility.facilityNo.toString()}" </gsp:scriptlet>
+				<FacilityList> 
+					<ProductGroup>$ProductGroup</ProductGroup>
+					<AmountApproved>$it.losaFacility.amtAppr</AmountApproved>
+					<AmountApprovedText>$it.AmountApprovedText</AmountApprovedText>
+					<TotalPurPrice>$TotalPurPrice</TotalPurPrice>
+					<CurrFacDurationInMonth>$it.CurrFacDurationInMonth</CurrFacDurationInMonth>
+					<HandlingFee>$it.HandlingFee</HandlingFee>
+					<SubsidyFee>$it.SubsidyFee</SubsidyFee>
+					<gsp:scriptlet>ClauseList.each {</gsp:scriptlet>
+						<gsp:customTagStart>StandardClauses_$it.docSubT</gsp:customTagStart>
+							<DocSubType>$it.docSubT</DocSubType>
+							<Type>$it.standardClause</Type>
+							<ClauseName>$it.clauseName</ClauseName>
+							<ClauseSeq>$it.seq</ClauseSeq>
+							<ClauseValue><gsp:CDATA>it.clauseValue</gsp:CDATA></ClauseValue>
+						<gsp:customTagEnd>StandardClauses_$it.docSubT</gsp:customTagEnd>
+					<gsp:scriptlet>}</gsp:scriptlet>
+				</FacilityList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+
+		<gsp:scriptlet>GuarantorList.each {</gsp:scriptlet>
+			<GuarantorList>
+				<GuarantorName>$it.losaCust.fullName</GuarantorName>
+			</GuarantorList>
+		<gsp:scriptlet>}</gsp:scriptlet>		
+	</LTR>
+</LTRS>
+

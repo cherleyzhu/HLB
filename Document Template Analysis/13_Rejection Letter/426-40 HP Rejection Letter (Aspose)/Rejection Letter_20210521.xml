@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<AppRefNo>$AppRefNo</AppRefNo>
+		<RejectReason>$RejectReason</RejectReason>
+		<RejectReasonBM>$RejectReasonBM</RejectReasonBM>
+	</LTR>
+</LTRS>

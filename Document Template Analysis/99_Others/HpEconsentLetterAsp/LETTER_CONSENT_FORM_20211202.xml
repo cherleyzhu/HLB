@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<gsp:scriptlet>if(currCust != null) {</gsp:scriptlet>
+			<CurrCustT>$currCust.custT</CurrCustT>
+			<CurrCustFullName>$currCust.fullName</CurrCustFullName>
+			<CurrCustId1>$currCust.id1</CurrCustId1>
+			<CurrCustT>$currCust.custT</CurrCustT>
+		<gsp:scriptlet>}else {</gsp:scriptlet>
+			<CurrCustT></CurrCustT>
+			<CurrCustFullName></CurrCustFullName>
+			<CurrCustId1></CurrCustId1>
+			<CurrCustT></CurrCustT>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<Contact>$contact</Contact>
+		<Email>$email</Email>
+		<Addr>$addrLine</Addr>
+		<Language>$language</Language>
+	</LTR>
+</LTRS>

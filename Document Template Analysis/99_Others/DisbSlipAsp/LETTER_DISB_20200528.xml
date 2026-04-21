@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+	
+	<gsp:scriptlet>disbList.each {</gsp:scriptlet>
+		<DisbList>
+			<OrgCode>$orgCode</OrgCode>
+			<PriAppName>$priAppName</PriAppName>
+			<VehRegNo>$vehRegNo</VehRegNo>
+			<HostAcctNo>$facHLBB.hostAcctNo</HostAcctNo>
+			<ApprLoanAmt>$apprLoanAmt</ApprLoanAmt>
+			<HandlingFee>$handlingFee</HandlingFee>
+			<GstAmt>$gstAmt</GstAmt>
+			<FundedDate>$fundedDate</FundedDate>
+			<SubProHoldHandling>$subProHoldHandling</SubProHoldHandling>
+			<PayMode>$it.payMode</PayMode>
+			<BeneName>$beneName</BeneName>
+			<PayModeDesc>$it.payModeDesc</PayModeDesc>
+			<BeneAcct>$it.beneAcct</BeneAcct>
+			
+			<TotalAmtPay>$it.totalAmtPay</TotalAmtPay>
+			<gsp:scriptlet>if(it.payMode.equals("IBG"))	{</gsp:scriptlet>
+				<IbgRefNo>$it.losaDisb.ibgRefNo</IbgRefNo>
+				<IBGBeneName>$it.losaDisb.beneficiaryName</IBGBeneName>
+				<BeneBankDesc>$it.beneBankDesc</BeneBankDesc>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		</DisbList>	
+	<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>

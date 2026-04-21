@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<AppRefNo>$AppRefNo</AppRefNo>
+		<GenerationDate>$GenerationDate</GenerationDate>
+		<OrgCode>$OrgCode</OrgCode>
+		<DealerName>$DealerName</DealerName>
+		<CpNo>$CpNo</CpNo>
+		<BranchAddress>$BranchAddress</BranchAddress>
+		<BranchTel>$BranchTel</BranchTel>
+		<BranchFax>$BranchFax</BranchFax>
+		
+		<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+				<ApplicantList>
+					<FullName>$it.fullName</FullName>
+					<CustID1>$it.id1</CustID1>
+				</ApplicantList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+					
+		<gsp:scriptlet>CollateralList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if(com.thetasp.coll.data.CollCollateral.TYPE_VEHICLE.equals(it.losaCollateral.comp_id.collCollateral.collType)){
+			</gsp:scriptlet>
+				<CollateralList>
+					<Make>$it.Make</Make>
+					<Model>$it.losaCollateral.comp_id.collCollateral.modelDesc</Model>
+					<EngineNo>$it.losaCollateral.comp_id.collCollateral.engineNo</EngineNo>
+					<ChassisNo>$it.losaCollateral.comp_id.collCollateral.chassisNo</ChassisNo>
+					<VehicleType>$it.VehicleType</VehicleType>
+					<AmountApproved>$AmountApproved</AmountApproved>
+				</CollateralList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>			
+	</LTR>
+</LTRS>
+

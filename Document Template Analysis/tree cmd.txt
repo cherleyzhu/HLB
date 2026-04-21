@@ -1,0 +1,1 @@
+tree "E:\Document\001_产品资料\002_HLB\Phase-2\001_HP\002_FDS\000_Deliverables\Document Template Analysis" /A > folder_structure.txt

@@ -1,0 +1,37 @@
+文件生成需要支持两种模式
+模式一：系统在业务流程中自动生成，70多种文件中有些系统是不会自动生成的，例如LOU used with and without settlement的版本，是sales根据需要手工触发生成
+模式二：sales根据需要手工重新生成，支持所有70多种文件的手工生成，目前是通过LOS的clause generation菜单下生成。指定App Ref No.并选择对应的文件种类后，提交生成
+两种模式采用同一套模版
+
+VehicleType中P的含义
+    Sales录单时如先选择U-Used Car后，会有Pre-registration的选项出现；P选项指dealer的样品车，已经注册过，属于二手车的子类
+
+LOU used with and without settlement的版本，是sales根据需要手工触发生成（通过LOS的clause generation菜单下），系统只会自动生成默认的标准版本
+
+Used Car场景Appendix3和4的用途
+    Appendix4 - 买方声明已经核实过车辆，并承诺维持车辆的所有权稳定以及按期还款
+    Appendix3 - 当卖方为个人时，卖方声明拥有该车辆的处置权利
+
+
+Seller Authorization Letter for Settlement
+    用于给原贷款行，说明车辆销售资金用于偿还原贷款，以及附加的退款条款
+Seller Letter of Undertaking (for Settlement)
+    用于给二手车出售的新贷款行，说明车辆销售资金用于偿还原贷款，以及附加的退款条款
+HLB业务中，Used Car with settlement目前仅支持原贷款为HLB自己发放的场景，因此上述两个文件中涉及的金融机构主体都是HLB.
+
+
+
+
+-----------------------------
+这些文件的使用场景，得再问一下
+    +---BioMetricAsp
+    +---CRAReportAsp
+        其中IsPriCorp=Y指的是公司客户，公司客户需要把担保人信息打印出来，其中应该要包含owner？个人客户只打印Hirer？
+    +---Credit Approval Template (XLS)
+    +---CreditTemplateHpAsp
+    +---DisbSlipAsp
+    +---EHakmilikAsp
+    +---HpEconsentLetterAsp
+    +---HpEconsentLogAsp
+    +---Pricing Approval Template (XLS)
+    \---PricingTemplateHpAsp

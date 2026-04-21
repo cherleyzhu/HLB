@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<AppRefNo>$losaApp.appRefNo</AppRefNo>
+		<ProductGroup>$ProductGroup</ProductGroup>
+		<gsp:scriptlet>if (DocExist == "Y"){</gsp:scriptlet>
+			<docT1>$docT1</docT1>
+			<docT2>$docT2</docT2>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>
+

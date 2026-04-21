@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<FisLodgeDate>$fisLodgeDate</FisLodgeDate>
+		<gsp:scriptlet>if(losaEHakmilik != null) {</gsp:scriptlet>
+			<FullName>$losaEHakmilik.fullName</FullName>
+			<VehRegNo>$losaEHakmilik.vehRegNo</VehRegNo>
+			<EngineNo>$losaEHakmilik.engineNo</EngineNo>
+			<ChassisNo>$losaEHakmilik.chassisNo</ChassisNo>
+			<FisRefNo>$losaEHakmilik.fisRefNo</FisRefNo>
+		<gsp:scriptlet>}else {</gsp:scriptlet>
+			<FullName></FullName>
+			<VehRegNo></VehRegNo>
+			<EngineNo></EngineNo>
+			<ChassisNo></ChassisNo>
+			<FisRefNo></FisRefNo>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<IdNew>$idNew</IdNew>
+		<Id1TypeDesc>$id1TypeDesc</Id1TypeDesc>
+		<ClaimTypeDesc>$claimTypeDesc</ClaimTypeDesc>
+		<OclNo>$oclNo</OclNo>
+		<BankCompCode>$bankCompCode</BankCompCode>
+		<FisStatus>$fisStatus</FisStatus>
+		<BankCompName>$bankCompName</BankCompName>
+		
+		<gsp:scriptlet>if(branch != null) {</gsp:scriptlet>
+			<BranchAddr1>$branch.addr1</BranchAddr1>
+			<BranchAddr2>$branch.addr2</BranchAddr2>
+			<BranchPostcode>$branch.postcode</BranchPostcode>
+			<BranchCity>$branch.city</BranchCity>
+			<BranchTelOffice>$branch.telOffice</BranchTelOffice>
+		<gsp:scriptlet>}else {</gsp:scriptlet>
+			<BranchAddr1></BranchAddr1>
+			<BranchAddr2></BranchAddr2>
+			<BranchPostcode></BranchPostcode>
+			<BranchCity></BranchCity>
+			<BranchTelOffice></BranchTelOffice>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<BranchCnty>$cnty</BranchCnty>
+		<VehicleTypeDesc>$vehicleTypeDesc</VehicleTypeDesc>
+	</LTR>
+</LTRS>

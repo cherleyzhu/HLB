@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<AllGuarantorSize>$allGuarantors.size()</AllGuarantorSize>
+		<gsp:scriptlet>allGuarantors.each {</gsp:scriptlet>
+			<AllGuarantors>
+				<FullName>$it.fullName</FullName>
+			</AllGuarantors>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<CpNo>$cpNo</CpNo>
+		<ConditionListSize>$ConditionList.size()</ConditionListSize>
+		<gsp:scriptlet>ConditionList.each {</gsp:scriptlet>
+			<ConditionList>
+				<Cond>$it.Cond</Cond>
+			</ConditionList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>

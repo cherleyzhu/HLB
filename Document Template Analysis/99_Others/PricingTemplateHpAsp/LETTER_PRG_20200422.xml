@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BankTypeCap>$BankTypeCap</BankTypeCap>
+		<PriFullName>$priCust.fullName</PriFullName>
+		<AppRefNo>$appRefNo</AppRefNo>
+		<ProductCodeDesc>$productCodeDesc</ProductCodeDesc>
+		<ProductCode>$mainFac.productCode</ProductCode>
+		<CampaignCodeDesc>$campaignCodeDesc</CampaignCodeDesc>
+		<RelWithBankEmpDesc>$relWihBankEmpDesc</RelWithBankEmpDesc>
+		<SalesOfficer>$salesOfficer</SalesOfficer>
+		<BranchName>$branchName</BranchName>
+		<PriorityBankDesc>$priorityBankDesc</PriorityBankDesc>
+		<ConnectedPartyDesc>$losaCreditReviewHLBB.connPartyDesc</ConnectedPartyDesc>
+		
+		<PriApplicantName>$priApplicantName</PriApplicantName>
+		<PriAge>$priCust.age</PriAge>
+		<OccupationDesc>$occupationDesc</OccupationDesc>
+		<PriCustT>$priCust.custT</PriCustT>
+		<gsp:scriptlet>if(priCust.custT == "I") {</gsp:scriptlet>
+			<CurrBizType>$currBizTypeDesc</CurrBizType>
+		<gsp:scriptlet>} else {</gsp:scriptlet>	
+			<BizNature>$bizNatureDesc</BizNature>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<VehListSize>$vehicles.size()</VehListSize>
+		<gsp:scriptlet>vehicles.each {</gsp:scriptlet>
+			<VehList>
+				<VehMakeDesc>$it.vehMakeDesc</VehMakeDesc>
+				<VehModelDesc>$it.vehModelDesc</VehModelDesc>
+				<RegistrationNo>$it.veh.registrationNo</RegistrationNo>
+				<RegDate>$it.veh.regDt</RegDate>
+				<EngineNo>$it.veh.engineNo</EngineNo>
+				<ChassisNo>$it.veh.chassisNo</ChassisNo>
+				<VehTypeDesc>$it.vehTypeDesc</VehTypeDesc>
+				<ManuYear>$it.veh.manufactureYear</ManuYear>
+				<ClassDesc>$it.classificationDesc</ClassDesc>
+				<DealerCodeDesc>$it.dealerCodeDesc</DealerCodeDesc>
+			</VehList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<FacListSize>$facilityDtlList.size()</FacListSize>
+		<gsp:scriptlet>facilityDtlList.each {</gsp:scriptlet>
+			<FacList>
+				<PurchasePrice>$it.purchasePrice</PurchasePrice>
+				<VplPrice>$it.vplPrice</VplPrice>
+				<AmtTotal>$it.amtTotal</AmtTotal>
+				<Duration>$it.duration</Duration>
+				<MofPurchaseAmt>$it.mofPurchaseAmt</MofPurchaseAmt>
+				<LoanToColl>$it.loanToColl</LoanToColl>
+			</FacList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<MemoListSize>$memoList.size()</MemoListSize>
+		<gsp:scriptlet>memoList.each {</gsp:scriptlet>
+			<Memo>
+				<CreateBySec>$it.createBySec</CreateBySec>
+				<CreateByName>$it.createByName</CreateByName>
+				<CreateDt>$it.memo.createDt</CreateDt>
+				<MemoText><gsp:CDATA>it.memo.memoText</gsp:CDATA></MemoText>
+			</Memo>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<AppliedActualRate>$losaFacInterestTier.appliedActualRate</AppliedActualRate>
+		<ApprActualRate>$losaFacInterestTier.apprActualRate</ApprActualRate>
+		<AppliedHandlingFee>$losaFacHpCampaignPricing.appliedHandlingFee</AppliedHandlingFee>
+		<AppliedHandlingFeeGst>$losaFacHpCampaignPricing.appliedHandlingFeeGst</AppliedHandlingFeeGst>
+		<EwpFee>$losaFacHpCampaignPricing.ewpFee</EwpFee>
+		<OtherFee>$losaFacHpCampaignPricing.otherFee</OtherFee>
+		<AppliedErr>$appliedErr</AppliedErr>
+		<AppliedErrGst>$appliedErrGst</AppliedErrGst>
+		<SubsidyFee>$losaFacHpCampaignPricing.subsidyFee</SubsidyFee>
+		<NoPrepaidInstal>$losaFacHpCampaignPricing.noPrepaidInstal</NoPrepaidInstal>
+		<ApprHandlingFee>$losaFacHpCampaignPricing.apprHandlingFee</ApprHandlingFee>
+		<ApprHandlingFeeGst>$losaFacHpCampaignPricing.apprHandlingFeeGst</ApprHandlingFeeGst>
+		<ApproveErr>$losaFacHpCampaignPricing.approveErr</ApproveErr>
+		<ApproveErrGst>$losaFacHpCampaignPricing.approveErrGst</ApproveErrGst>
+		
+		<LosaDecisionCodeMtnceListSize>$losaDecisionCodeMtnceList.size()</LosaDecisionCodeMtnceListSize>
+		<gsp:scriptlet>losaDecisionCodeMtnceList.each {</gsp:scriptlet>
+			<DecisionCodeMtnces>
+				<CreateDt>$it.dec.createDt</CreateDt>
+				<AppliedAmt>$it.dec.appliedAmt</AppliedAmt>
+				<IntRate>$it.dec.intRate</IntRate>
+				<HandlingFee>$it.dec.handlingFee</HandlingFee>
+				<HandlingFeeGst>$it.dec.handlingFeeGst</HandlingFeeGst>
+				<Eir>$it.dec.eir</Eir>
+				<EirGst>$it.dec.eirGst</EirGst>
+				<MarginOfFinance>$it.dec.marginOfFinance</MarginOfFinance>
+				<MofMv>$it.dec.mofMv</MofMv>
+				<StaffIdDesc>$it.staffIdDesc</StaffIdDesc>
+			</DecisionCodeMtnces>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>

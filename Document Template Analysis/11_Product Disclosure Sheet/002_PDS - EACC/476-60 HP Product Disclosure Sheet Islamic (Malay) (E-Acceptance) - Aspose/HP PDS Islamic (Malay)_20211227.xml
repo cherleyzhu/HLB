@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<gsp:scriptlet>ApprovedFacilities.each { def facilityNo = "${it.losaFacility.facilityNo.toString()}" </gsp:scriptlet>
+				<FacilityList> 
+					<BalancePayable>$it.BalancePayable</BalancePayable>
+					<Installment>$it.Installment</Installment>
+					<ActualMargin>$it.ActualMargin</ActualMargin>
+					<IsActualMarginPositive>$it.IsActualMarginPositive</IsActualMarginPositive>
+					<BaseLendingRate>$it.BaseLendingRate</BaseLendingRate>
+					<ActualRate>$it.ActualRate</ActualRate>
+					<PurchaseAmountRate>$it.PurchaseAmountRate</PurchaseAmountRate>
+					<AmountApproved>$it.AmountApproved</AmountApproved>
+					<RateType>$it.RateType</RateType>
+					<CurrFacDurationInMonth>$it.CurrFacDurationInMonth</CurrFacDurationInMonth>
+					<ApprovalDate>$ApprovalDate</ApprovalDate>
+					<APR>$it.losaFacility.apr</APR>
+					<ProductGroup>$ProductGroup</ProductGroup>
+					
+					<AcceptDt>$AcceptDt</AcceptDt>
+					<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+						<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+							<ApplicantList>
+								<FullName>$it.fullName</FullName>
+								<CustID1>$it.id1</CustID1>
+							</ApplicantList>
+						<gsp:scriptlet>}</gsp:scriptlet>
+					<gsp:scriptlet>}</gsp:scriptlet>
+				</FacilityList>
+		<gsp:scriptlet>}</gsp:scriptlet>		
+		<gsp:scriptlet>EAcceptanceFields.each {</gsp:scriptlet>
+			<gsp:customTagStart>$it.fieldName</gsp:customTagStart>$it.value<gsp:customTagEnd>$it.fieldName</gsp:customTagEnd>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<DocExist>$DocExist</DocExist>
+		<gsp:scriptlet>if (BarcodeImageAcctNo != ""){</gsp:scriptlet>
+			<BarcodeImageAcctNo>$BarcodeImageAcctNo</BarcodeImageAcctNo>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>if (DocExist == "Y"){</gsp:scriptlet>
+			<DocT0>$docT0</DocT0>
+			<DocT1>$docT1</DocT1>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<ProductGrp>$ProductGrp</ProductGrp>
+		<OrgCode>$OrgCode</OrgCode>
+		
+		<LoanAccountNo>$LoanAccountNo</LoanAccountNo>
+		<FundingDate>$FundingDate</FundingDate>
+		
+		<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+				<ApplicantList>
+					<FullName>$it.fullName</FullName>
+					<CustID1>$it.id1</CustID1>
+				</ApplicantList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<PrimaryCustMailAddrDtl>$PrimaryCustMailAddrDtl</PrimaryCustMailAddrDtl>
+		<BookBranchAddress>$BookBranchAddress</BookBranchAddress>
+	</LTR>
+</LTRS>

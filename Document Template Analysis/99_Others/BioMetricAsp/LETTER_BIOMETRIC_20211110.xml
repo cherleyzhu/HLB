@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<AppRefNo>$appRefNo</AppRefNo>
+		<Name>$name</Name>
+		<IdNo>$idNo</IdNo>
+		<StaffCode>$staffCode</StaffCode>
+		<BioStatusDesc>$bioStatusDesc</BioStatusDesc>
+		<TriggerPointDesc>$triggerPointDesc</TriggerPointDesc>
+		<VerificationTypeDesc>$verificationTypeDesc</VerificationTypeDesc>
+		
+		<gsp:scriptlet>if(bioMetric != null) {</gsp:scriptlet>
+			<BioReqDt>$bioMetric.reqDt</BioReqDt>
+			<BioRespDt>$bioMetric.respDt</BioRespDt>
+			<TriggerCounter>$bioMetric.triggerCounter</TriggerCounter>
+			<Remarks>$bioMetric.remarks</Remarks>
+		<gsp:scriptlet>}else {</gsp:scriptlet>
+			<BioReqDt></BioReqDt>
+			<BioRespDt></BioRespDt>
+			<TriggerCounter></TriggerCounter>
+			<Remarks></Remarks>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>

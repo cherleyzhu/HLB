@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<AppRefNo>$app.appRefNo</AppRefNo>
+		<CpNo>$cpNo</CpNo>
+		<AppDt>$app.appDt</AppDt>
+		<CustConsentListSize>$custConsentList.size()</CustConsentListSize>
+		<gsp:scriptlet>custConsentList.each {</gsp:scriptlet>
+			<CustConsentList>
+				<CustName>$it.CustName</CustName>
+				<ContactNum>$it.CustConsent.contactNum</ContactNum>
+				<ReqTime>$it.CustConsent.reqTime</ReqTime>
+				<SentTime>$it.CustConsent.sentTime</SentTime>
+				<RecTime>$it.CustConsent.recvTime</RecTime>
+				<CustSeq>$it.CustConsent.seq</CustSeq>
+				<RespContent>$it.CustConsent.respContent</RespContent>
+				<Status>$it.CustConsent.status</Status>
+				<Remarks>$it.replRemarks</Remarks>
+				<TriggerCount>$it.CustConsent.triggerCount</TriggerCount>
+			</CustConsentList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+	</LTR>
+</LTRS>

@@ -1,0 +1,119 @@
++---00_Application Form
+|   +---415-47 HP Application Form - Aspose
+|   +---459-72 HP Application Form (Malay) - Aspose
+|   +---469-76 HP Application Form (Malay) (E-Acceptance Amendment) - Aspose
+|   +---470-75 HP Application Form (English) (E-Acceptance Amendment) - Aspose
+|   +---471-74 HP Application Form (Malay) (E-Acceptance) - Aspose
+|   \---472-73 HP Application Form (English) (E-Acceptance) - Aspose
++---01_HP Agreement
+|   +---001_HP Agreement Part1
+|   |   +---372-01 Hire Purchase Agreement - Part 1 (English) Aspose
+|   |   +---373-04 Hire Purchase i-Agreement �C Part 1 (Malay) Aspose
+|   |   +---379-02 Hire Purchase Agreement �C Part 1 (Malay) - Aspose
+|   |   \---380-03 Hire Purchase i-Agreement �C Part 1 (English) - Aspose
+|   +---002_HP Agreement Part1 - EACC
+|   |   +---475-51 Hire Purchase Agreement (Conventional) - Part 1 (English) (E-Acceptance) - Aspose
+|   |   +---477-52 Hire Purchase Agreement (Conventional) - Part 1 (Malay) (E-Acceptance) �C Aspose
+|   |   +---489-53 Hire Purchase i-Agreement (Islamic) - Part 1 (English) (E-Acceptance) - Aspose
+|   |   \---491-54 Hire Purchase i-Agreement (Islamic) - Part 1 (Malay) (E-Acceptance) - Aspose
+|   \---003_HP Agreement - EACC Amend
+|       +---466-65 Hire Purchase i-Agreement (Islamic) - Part 1 (Malay) (E-Acceptance Amendment) - Aspose
+|       +---467-64 Hire Purchase i-Agreement (Islamic) - Part 1 (English) (E-Acceptance Amendment) - Aspose
+|       +---468-63 Hire Purchase Agreement (Conventional) - Part 1 (Malay) (E-Acceptance Amendment) - Aspose
+|       \---479-62 Hire Purchase Agreement (Conventional) - Part 1 (English) (E-Acceptance Amendment) - Aspose
++---02_HP Agreement Appendix
+|   +---374-05 Appendix to Hire Purchase Agreement (English) - Aspose
+|   +---375-07 Appendix to Hire Purchase i-Agreement (English) - Aspose
+|   +---376-08 Appendix to Hire Purchase i-Agreement (Malay) - Aspose
+|   \---381-06 Appendix to Hire Purchase Agreement (Malay) - Aspose
++---03_HP Agreement for Guarantor
+|   +---322_09 Guarantee of Hire Purchase Agreement - Aspose from PROD as at 31032026
+|   +---323_10 Guarantee of Hire Purchase i-Agreement - Aspose PROD as at 31032026
+|   +---334_28 Hire Purchase Guarantor Right & Liabilities Waiver Form (FULL) Aspose PROD as at 01042026
+|   +---Discard
+|   |   +---377-09 Guarantee of Hire Purchase Agreement - Aspose
+|   |   +---378-10 Guarantee of Hire Purchase i-Agreement - Aspose
+|   |   +---388-28 Hire Purchase Guarantor Right & Liabilities Waiver Form (FULL) Aspose
+|   |   +---439-28 Hire Purchase Guarantor Right & Liabilities Waiver Form (FULL) - Aspose
+|   |   +---440-09 Guarantee of Hire Purchase Agreement - Aspose
+|   |   \---441-10 Guarantee of Hire Purchase i-Agreement - Aspose
+|   \---Samples
++---04_HP Covering Letter
+|   +---382-12 Hire Purchase Covering Letter to Guarantor - Aspose
+|   \---383-11 Hire Purchase Covering Letter to Hirer - Aspose
++---05_HP Agreement Second Schedule
+|   +---389-13 Hire Purchase Second Schedule PART I - Aspose
+|   +---390-14 Hire Purchase Second Schedule PART II - Aspose
+|   +---465-66 Hire Purchase Second Schedule PART I (E-Acceptance Amendment) - Aspose
+|   \---493-55 Hire Purchase Second Schedule PART I (E-Acceptance) - Aspose
++---06_HP T & C
+|   +---384-15 HP & IHP Terms & Conditions Aspose
+|   +---385-16 HP & IHP Terms & Conditions BM Aspose
+|   +---386-18 HP i-Terms & Conditions BM Aspose
+|   \---391-17 HP i-Terms & Conditions Aspose
++---07_Appendix 3 & 4
+|   +---387-19 Appendix 3 (Rev0814) Dealer or Vendor Indemnity Letter - Aspose
+|   +---392-20 Appendix 4 (Rev022020) Customer or Hirer Indemnity Letter - Aspose
+|   +---473-71 Appendix 4 Customer or Hirer Indemnity Letter (E-Acceptance Amendment) - Aspose
+|   \---474-61 Appendix 4 Customer or Hirer Indemnity Letter (E-Acceptance) - Aspose
++---08_Seller Related Letters
+|   +---393-21 HP066(1) Rev0112 Delivery Receipt - Aspose
+|   +---394-22 HP216 Seller Invoice (Direct) - Aspose
+|   +---395-23 HP276(1) Dealer Indemnity Letter for funding before transfer (FBTorUsed) - Aspose
+|   +---396-24 HP546(2) Seller Authorization Letter for Settlement - Aspose
+|   +---397-25 HP556(1) Seller Letter of Undertaking (for Settlement) - Aspose
+|   \---398-26 HP566(2) Dealer Indemnity Letter for Funding Before Registration (FBR) - Aspose
++---09_Letter of Undertaking & Conditional Approval
+|   +---423-38 Cancellation Letter of Undertaking - Aspose
+|   +---424-39 Conditional Approval Memo (Aspose)
+|   +---Clause in LOU
+|   +---HP_LOU
+|   |   +---425-44 HP Letter of Undertaking Islamic - Aspose
+|   |   +---427-41 HP Letter Of Undertaking Conventional (E) - Aspose
+|   |   +---428-43 HP Letter Of Undertaking Islamic (E) - Aspose
+|   |   +---429-42 HP Letter of Undertaking Conventional - Aspose
+|   |   \---Clause Setup
+|   +---HP_LOU_Used_NO_ST
+|   |   +---413-33 HP Letter Of Undertaking (Used Without Settlement) Conventional (E) - Aspose
+|   |   +---414-34 HP Letter of Undertaking (Used Without Settlement) Conventional - Aspose
+|   |   +---416-35 HP Letter Of Undertaking (Used Without Settlement) Islamic (E) - Aspose
+|   |   \---420-36 HP Letter of Undertaking (Used Without Settlement) Islamic - Aspose
+|   \---HP_LOU_Used_ST
+|       +---409-29 HP Letter Of Undertaking (Used With Settlement) Conventional (E) - Aspose
+|       +---410-30 HP Letter of Undertaking (Used With Settlement) Conventional - Aspose
+|       +---411-31 HP Letter Of Undertaking (Used With Settlement) Islamic (E) - Aspose
+|       \---412-32 HP Letter of Undertaking (Used With Settlement) Islamic - Aspose
++---10_Letter of Acknowledgement
+|   +---399-27 HP576(1) Letter of Acknowledgement by Hirer on Commencement of Installment (FBR) - Aspose
+|   \---417-37 Dealer LOA - Aspose
++---11_Product Disclosure Sheet
+|   +---001_PDS
+|   |   +---421-45 HPIHP Product Disclosure Sheet Conventional (English) �C Aspose
+|   |   +---449-48 HPIHP Product Disclosure Sheet Conventional (Malay) - Aspose
+|   |   +---450-49 HP Product Disclosure Sheet Islamic (Malay) - Aspose
+|   |   \---499-46 HP Product Disclosure Sheet Islamic (English) - Aspose
+|   +---002_PDS - EACC
+|   |   +---476-60 HP Product Disclosure Sheet Islamic (Malay) (E-Acceptance) - Aspose
+|   |   +---478-59 HP & IHP Product Disclosure Sheet Conventional (Malay) (E-Acceptance) - Aspose
+|   |   +---490-57 HP Product Disclosure Sheet Islamic (English) (E-Acceptance) - Aspose
+|   |   \---492-56 HP & IHP Product Disclosure Sheet Conventional (English) (E-Acceptance) - Aspose
+|   \---003_PDS - EACC Amend
+|       +---461-70 HP Product Disclosure Sheet Islamic (Malay) (E-Acceptance Amendment) - Aspose
+|       +---462-69 HP & IHP Product Disclosure Sheet Conventional (Malay) (E-Acceptance Amendment) - Aspose
+|       +---463-68 HP Product Disclosure Sheet Islamic (English) (E-Acceptance Amendment) - Aspose
+|       \---464-67 HP & IHP Product Disclosure Sheet Conventional (English) (E-Acceptance Amendment) - Aspose
++---12_E-Acceptance Print Log
+|   \---460-HP E-Acceptance Print Log (Aspose)
++---13_Rejection Letter
+|   \---426-40 HP Rejection Letter (Aspose)
+\---99_Others
+    +---BioMetricAsp
+    +---CRAReportAsp
+    +---Credit Approval Template (XLS)
+    +---CreditTemplateHpAsp
+    +---DisbSlipAsp
+    +---EHakmilikAsp
+    +---HpEconsentLetterAsp
+    +---HpEconsentLogAsp
+    +---Pricing Approval Template (XLS)
+    \---PricingTemplateHpAsp

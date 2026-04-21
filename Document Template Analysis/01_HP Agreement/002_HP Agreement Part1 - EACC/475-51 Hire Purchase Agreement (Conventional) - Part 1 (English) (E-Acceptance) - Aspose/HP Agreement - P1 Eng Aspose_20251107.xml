@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<AppRefNo>$AppRefNo</AppRefNo>
+		<ApprCount>$ApprCount</ApprCount>
+		<ProductGrp>$ProductGrp</ProductGrp>
+		<AppDt>$AppDt</AppDt>
+		<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+				<ApplicantList>
+					<FullName>$it.fullName</FullName>
+					<CustID1>$it.id1</CustID1>
+				</ApplicantList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<gsp:scriptlet>CollateralList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if(com.thetasp.coll.data.CollCollateral.TYPE_VEHICLE.equals(it.losaCollateral.comp_id.collCollateral.collType)){
+			</gsp:scriptlet>
+			<CollateralList>
+				<VehicleType>$it.losaCollateral.comp_id.collCollateral.vehicleType</VehicleType>
+				<Make>$it.Make</Make>
+				<Model>$it.losaCollateral.comp_id.collCollateral.modelDesc</Model>
+				<RegistrationNo>$it.losaCollateral.comp_id.collCollateral.registrationNo</RegistrationNo>
+				<EngineNo>$it.losaCollateral.comp_id.collCollateral.engineNo</EngineNo>
+				<ChassisNo>$it.losaCollateral.comp_id.collCollateral.chassisNo</ChassisNo>
+				<PriApplicantHouseOfficeAddres>$PriApplicantHouseOfficeAddres</PriApplicantHouseOfficeAddres>
+				<ProductGrp>$ProductGrp</ProductGrp>
+				<gsp:scriptlet>if (DocExist == "Y"){</gsp:scriptlet>
+					<docT0>$docT0</docT0>
+					<docT1>$docT1</docT1>
+					<docT2>$docT2</docT2>
+					<docT1>$docT3</docT1>
+					<docT2>$docT4</docT2>
+					<docT6>$docT6</docT6>
+					<docT7>$docT7</docT7>
+					<docT8>$docT8</docT8>
+					<docT10>$docT10</docT10>										
+				<gsp:scriptlet>}</gsp:scriptlet>
+			</CollateralList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<PrimaryCustMailAddrDtl>$PrimaryCustMailAddrDtl</PrimaryCustMailAddrDtl>
+		
+		<gsp:scriptlet>ApprovedFacilities.each { def facilityNo = "${it.losaFacility.facilityNo.toString()}" </gsp:scriptlet>
+			<gsp:scriptlet>if ("Y".equals(it.losaFacility.mainProdInd)){</gsp:scriptlet>
+				<FacilityList> 
+					<FacilityNo>$it.losaFacility.facilityNo.toString()</FacilityNo>
+					<FacApprovedAmt>$it.losaFacility.amtAppr</FacApprovedAmt>
+					<AnnualPercentageRate>$it.losaFacility.apr</AnnualPercentageRate>
+					<gsp:scriptlet>if (it.ActualRate != 0){</gsp:scriptlet>
+						<ActualRate>$it.ActualRate</ActualRate>
+					<gsp:scriptlet>}</gsp:scriptlet>
+					<gsp:scriptlet>if (it.BaseLendingRate != 0){</gsp:scriptlet>
+						<BaseLendingRate>$it.BaseLendingRate</BaseLendingRate>
+					<gsp:scriptlet>}</gsp:scriptlet>
+					<gsp:scriptlet>if (it.ActualMargin != 0){</gsp:scriptlet>
+						<ActualMargin>$it.ActualMargin</ActualMargin>
+					<gsp:scriptlet>}</gsp:scriptlet>
+
+					<TotalBalancePayable>$it.TotalBalancePayable</TotalBalancePayable>
+					<CurrFacDurationInMonth>$it.CurrFacDurationInMonth</CurrFacDurationInMonth>
+					<HighestInstalment>$it.losaFacility.highestInstalment</HighestInstalment>
+					<FinalInstalment>$it.losaFacility.lastInstalment</FinalInstalment>
+					<TotalTermCharges>$it.losaFacility.totalTermCharges</TotalTermCharges>
+					<RateT>$it.RateT</RateT>
+				</FacilityList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<gsp:scriptlet>EAcceptanceFields.each {</gsp:scriptlet>
+			<gsp:customTagStart>$it.fieldName</gsp:customTagStart>$it.value<gsp:customTagEnd>$it.fieldName</gsp:customTagEnd>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<AppDt>$AppDt</AppDt>
+		<AppDtTime>$AppDtTime</AppDtTime>
+		<AcceptDt>$AcceptDt</AcceptDt>
+		<AcceptDtTime>$AcceptDtTime</AcceptDtTime>
+		<FundMonthInBM>$FundMonthInBM</FundMonthInBM>
+		<FundDay>$FundDay</FundDay>
+		<FundMonth>$FundMonth</FundMonth>
+		<FundYear>$FundYear</FundYear>
+		<FundDate>$FundDate</FundDate>
+		<FundDateTime>$FundDateTime</FundDateTime>
+	</LTR>
+</LTRS>

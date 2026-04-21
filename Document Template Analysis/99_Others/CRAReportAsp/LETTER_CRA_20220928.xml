@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<CurrentLoginUser>$currentLoginUser</CurrentLoginUser>
+		<AppRefNo>$appRefNo</AppRefNo>
+		<ApprCount>$apprCount</ApprCount>
+		<CpNo>$appHLBB.cpNo</CpNo>
+		<AppDt>$app.appDt</AppDt>
+		<ChannelDesc>$channelDesc</ChannelDesc>
+		<SourceDesc>$sourceCodeDesc</SourceDesc>
+		<SalesName>$salesName</SalesName>
+		<ProductCodeDesc>$productCodeDesc</ProductCodeDesc>
+		<ProductCode>$mainFac.productCode</ProductCode>
+		<SalesLogId>$salesLogId</SalesLogId>
+		<OrgCodeDesc>$orgCodeDesc</OrgCodeDesc>
+		<SalesMobile>$salesMobile</SalesMobile>
+		<HostAccNo>$hostAccNo</HostAccNo>
+		<BranchManagerName>$branchManagerName</BranchManagerName>
+		<FundDate>$fundDate</FundDate>
+		<AgrmtDate>$agrmtDate</AgrmtDate>
+		<BranchManagerCode>$branchManagerCode</BranchManagerCode>
+		<IsPriCorp>$isPriCorp</IsPriCorp>
+		<HasGuarantor>$hasGuarantor</HasGuarantor>
+		<CustListSize>$losaCusts.size()</CustListSize>
+		<gsp:scriptlet>losaCusts.each {</gsp:scriptlet>
+			<CustList>
+				<CustT>$it.cust.custT</CustT>
+				<FullName>$it.cust.fullName</FullName>
+				<ExternalCisNo>$it.cust.externalCisId</ExternalCisNo>
+				<AppJointTDesc>$it.appJointTDesc</AppJointTDesc>
+				<PriRelationDesc>$it.priRelationDesc</PriRelationDesc>
+				<Id1TypeDesc>$it.idTypeDesc</Id1TypeDesc>
+				<Id1>$it.cust.id1</Id1>
+				<Dob>$it.cust.dob</Dob>
+				<NationalityDesc>$it.nationalityDesc</NationalityDesc>
+				<CntyOfOperationDesc>$it.cntyOfOperationDesc</CntyOfOperationDesc>
+				<BioIndDesc>$it.bioIndDesc</BioIndDesc>
+			</CustList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<IdentityVerification>$identityVerification</IdentityVerification>
+		<AgreeAccptType>$agreeAccptType</AgreeAccptType>
+		<EAccptStatus>$eAccptStatus</EAccptStatus>
+		<PrimaryMailingContact>$primaryMailingContact</PrimaryMailingContact>
+		<PrimaryEmail>$primaryEmail</PrimaryEmail>
+		<PrimaryMailingAddress>$primaryMailingAddress</PrimaryMailingAddress>
+		<PrimaryRegAdd>$primaryRegAdd</PrimaryRegAdd>
+		<gsp:scriptlet>GuarantorList.each {</gsp:scriptlet>
+			<GuarantorList>
+				<GtrNameAndMailingAddr><gsp:CDATA>it.gtrNameAndMailingAddr</gsp:CDATA></GtrNameAndMailingAddr>
+				<GtrNameAndMailingEmail>$it.gtrNameAndMailingEmail</GtrNameAndMailingEmail>
+				<GtrNameAndMailingContact>$it.gtrNameAndMailingContact</GtrNameAndMailingContact>
+				<LastInd>$it.lastInd</LastInd>
+			</GuarantorList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<GtrNameAndRegisAddr><gsp:CDATA>gtrNameAndRegisAddr</gsp:CDATA></GtrNameAndRegisAddr>	
+		<CollateralVehicleAddress>$CollateralVehicleAddr</CollateralVehicleAddress>
+		<AppType>$app.appType</AppType>
+		<PurchaseFrom>$purchaseFrom</PurchaseFrom>
+			<gsp:scriptlet>if(purchaseFrom =="D") {</gsp:scriptlet>
+				<DealerName>$dealerName</DealerName>
+				<DealerCode>$dealerCode</DealerCode>
+				<IBGAcctNo>$IBGAcctNo</IBGAcctNo>
+				<GstRegNo>$gstRegNo</GstRegNo>
+				<BeneBankName>$beneBankName</BeneBankName>
+				<Remark>$remark</Remark>
+				<DealerLimit>$dealerLimit</DealerLimit>
+				<RsvAmtU>$rsvAmtU</RsvAmtU>
+				<UnderLimitFBT>$underLimitFBT</UnderLimitFBT>
+				<UnderLimitFBR>$underLimitFBR</UnderLimitFBR>
+				<DelinquencyRate>$delinquencyRate</DelinquencyRate>
+				<DealerStatus>$dealerStatus</DealerStatus>
+			<DealerAddress>$dealerAddress</DealerAddress>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<SellerName>$sellerName</SellerName>
+		<SellerId>$sellerId</SellerId>
+		<SellerIdTypeDesc>$sellerIdTypeDesc</SellerIdTypeDesc>
+		<SellerRelDesc>$sellerRelDesc</SellerRelDesc>
+		<SellerContact>$sellerContact</SellerContact>
+				
+				
+		<VehListSize>$vehicles.size()</VehListSize>
+		<gsp:scriptlet>vehicles.each {</gsp:scriptlet>
+			<VehList>
+				<PurchaseFrom>$purchaseFrom</PurchaseFrom>
+				<gsp:scriptlet>if(purchaseFrom =="D") {</gsp:scriptlet>
+					<DealerName>$dealerName</DealerName>
+					<DealerCode>$dealerCode</DealerCode>
+					<IBGAcctNo>$IBGAcctNo</IBGAcctNo>
+					<GstRegNo>$gstRegNo</GstRegNo>
+					<BeneBankName>$beneBankName</BeneBankName>
+					<Remark>$remark</Remark>
+					<DealerLimit>$dealerLimit</DealerLimit>
+					<RsvAmtU>$rsvAmtU</RsvAmtU>
+					<UnderLimitFBT>$underLimitFBT</UnderLimitFBT>
+					<UnderLimitFBR>$underLimitFBR</UnderLimitFBR>
+					<DelinquencyRate>$delinquencyRate</DelinquencyRate>
+					<DealerStatus>$dealerStatus</DealerStatus>
+					<DealerAddress>$dealerAddress</DealerAddress>
+				<gsp:scriptlet>}</gsp:scriptlet>
+				<SellerName>$sellerName</SellerName>
+				<SellerId>$sellerId</SellerId>
+				<SellerIdTypeDesc>$sellerIdTypeDesc</SellerIdTypeDesc>
+				<SellerRelDesc>$sellerRelDesc</SellerRelDesc>
+				<SellerContact>$sellerContact</SellerContact>
+				<AppType>$app.appType</AppType>
+				<RateT>$facTier.rateT</RateT>
+				<OTRPrice>$OTRPrice</OTRPrice> 
+				<AmtAppr>$amtAppr</AmtAppr>
+				<ApprIntRate>$apprIntRate</ApprIntRate>
+				<DurationAppr>$durationAppr</DurationAppr>
+				<gsp:scriptlet>if(pricing !=null) {</gsp:scriptlet>
+					<ApprHandlingFeeGst>$pricing.apprHandlingFeeGst</ApprHandlingFeeGst>
+					<ApprHandlingFee>$pricing.apprHandlingFee</ApprHandlingFee>
+				<gsp:scriptlet>} else {</gsp:scriptlet>
+					<ApprHandlingFeeGst></ApprHandlingFeeGst>
+					<ApprHandlingFee></ApprHandlingFee>
+				<gsp:scriptlet>}</gsp:scriptlet>
+				<ApprEwpFee>$apprEwpFee</ApprEwpFee>
+				<ApprSubsidyFee>$apprSubsidyFee</ApprSubsidyFee>
+				<RetSum>$retSum</RetSum>
+				<ApprInstallment>$apprInstallment</ApprInstallment>
+				<FinalInstall>$finalInstall</FinalInstall>
+				<ApprErr>$apprErr</ApprErr>
+				<ApprMof>$apprMOF</ApprMof>
+				<GlobalDsr>$globalDsr</GlobalDsr>
+				<FdPledge>$fdPledge</FdPledge>
+				<gsp:scriptlet>collFDReceipt.each {</gsp:scriptlet>
+					<Fdrs>
+						<FdrNo>$it.fdrNo</FdrNo>
+					</Fdrs>
+				<gsp:scriptlet>}</gsp:scriptlet>
+				<CollDesc>$collDesc</CollDesc>
+				<VehMakeDesc>$vehMakeDesc</VehMakeDesc>
+				<VehModelDesc>$vehModelDesc</VehModelDesc>
+				<RegistrationNo>$veh.registrationNo</RegistrationNo>
+				<RegDate>$veh.regDt</RegDate>
+				<EngineNo>$veh.engineNo</EngineNo>
+				<ChassisNo>$veh.chassisNo</ChassisNo>
+				<VehTypeDesc>$vehTypeDesc</VehTypeDesc>
+				<ManuYear>$veh.manufactureYear</ManuYear>
+				<ClassDesc>$classificationDesc</ClassDesc>
+				<Capacity>$veh.engineCapacity</Capacity>
+				<Purpose>$purposeDesc</Purpose>
+				<BNMSectorCodeDesc>$bnmSectorCodeDesc</BNMSectorCodeDesc>
+				<SmallScaleCodeDesc>$smallScaleCodeDesc</SmallScaleCodeDesc>
+				<LOUReassign>$LOUReassign</LOUReassign>
+				<PromoPack>$promoPack</PromoPack>
+				<SourceCode>$app.reffererSrc</SourceCode>
+				<HHF>$HHF</HHF>
+				<FBR>$FBR</FBR>
+				<FBT>$FBT</FBT>
+				<UsedSettle>$usedSettle</UsedSettle>
+				<FullMaint>$fullMaint</FullMaint>
+				<CraRemarks>$craRemarks</CraRemarks>
+				<CustDeletedInd>$custDeletedInd</CustDeletedInd>
+				<gsp:scriptlet>if (facTier.rateT == "BLR"){</gsp:scriptlet>
+					<BLRRate>$BLRRate</BLRRate>
+				<gsp:scriptlet>}</gsp:scriptlet>
+				<gsp:scriptlet>if (facTier.rateT == "BR"){</gsp:scriptlet>
+					<BRRate>$BRRate</BRRate>
+				<gsp:scriptlet>}</gsp:scriptlet>
+				
+				<ApprOriginalMargin>$apprOriginalMargin</ApprOriginalMargin>
+				<ApprMargin>$apprMargin</ApprMargin>
+				<RetPeriod>$retPeriod</RetPeriod>
+				<ApprErrGst>$apprErrGst</ApprErrGst>
+				<ApprStaff>$apprStaff</ApprStaff>
+				<ApprGlobalDSR>$apprGlobalDSR</ApprGlobalDSR>
+				
+				<TradeInMake>$tradeInMake</TradeInMake>
+				<TradeInModel>$tradeInModel</TradeInModel>
+				<TradeInReg>$tradeInReg</TradeInReg>
+				<TradeInEng>$tradeInEng</TradeInEng>
+				<TradeInCha>$tradeInCha</TradeInCha>
+				<TradeInValue>$tradeInValue</TradeInValue>
+				<DateSubmission>$dateSubmission</DateSubmission>
+				<TransferDate>$transferDate</TransferDate>
+				<RcTransfer>$rcTransDesc</RcTransfer>
+				<OriRc>$oriRcDesc</OriRc>
+				<AnnRoadTax>$annRoadTax</AnnRoadTax>
+				<RoadTacExpiryDate>$roadTacExpiryDate</RoadTacExpiryDate>
+				<RunnerCodeDesc>$runnerCodeDesc</RunnerCodeDesc>
+				<InsuranceType>$insuranceType</InsuranceType>
+				<InsuranceCom>$insuranceCom</InsuranceCom>
+				<InsuranceComDesc>$insuranceComDesc</InsuranceComDesc>
+				<CoverNote>$coverNote</CoverNote>
+				<AmtInsured>$amtInsured</AmtInsured>
+				<InsurancePremium>$it.insuranceAmt</InsurancePremium>
+				<InsuranceEffecDate>$insuranceEffecDate</InsuranceEffecDate>
+				<PolicyNo>$policyNo</PolicyNo>
+				<ExpiryDate>$expiryDate</ExpiryDate>
+				<IssueDate>$issueDate</IssueDate>
+				<CashPrice>$cashPrice</CashPrice>
+				<PurchaseDate>$purchaseDate</PurchaseDate>
+				<DwnTradeIn>$dwnTradeIn</DwnTradeIn>
+				<DownCash>$downCash</DownCash>
+				<RegFee>$regFee</RegFee>
+				<FreightCharge>$freightCharge</FreightCharge>
+				
+
+				<gsp:scriptlet>if (FISResult != null){</gsp:scriptlet>
+					<FisStatus>$FISResultStatus</FisStatus>
+					<ClaimedByComm>$FISResult.claimedByCom</ClaimedByComm>
+					<FisChassisNo>$FISResult.chassisNo</FisChassisNo>
+					<FisEngineNo>$FISResult.engineNo</FisEngineNo>
+					<FisRegNo>$FISResult.regNo</FisRegNo>
+					<IcNo>$FISResultIdNo</IcNo>
+					<SerialNo>$SerialNo</SerialNo>
+				<gsp:scriptlet>}else{</gsp:scriptlet>
+					<FisStatus></FisStatus>
+					<ClaimedByComm></ClaimedByComm>
+					<FisChassisNo></FisChassisNo>
+					<FisEngineNo></FisEngineNo>
+					<FisRegNo></FisRegNo>
+					<IcNo></IcNo>
+					<SerialNo></SerialNo>
+				<gsp:scriptlet>}</gsp:scriptlet>		
+			</VehList>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<CondApprovalList>$condApprovalList.size()</CondApprovalList>
+		<gsp:scriptlet>condApprovalList.each {</gsp:scriptlet>
+			<CondAppr>
+				<Indx>$it.idx</Indx>
+				<Condition>$it.condition</Condition>
+			</CondAppr>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<CStepsSize>$cSteps.size()</CStepsSize>
+		<gsp:scriptlet>cSteps.each {</gsp:scriptlet>
+			<CSteps>
+				<RefStatusDesc>$it.refStatusDesc</RefStatusDesc>
+				<ActionByName>$it.actionByName</ActionByName>
+				<FinishDate>$it.cStep.finishDate</FinishDate>
+				<LastStatusDesc>$it.lastStatusDesc</LastStatusDesc>
+			</CSteps>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<PStepsSize>$pSteps.size()</PStepsSize>
+		<gsp:scriptlet>pSteps.each {</gsp:scriptlet>
+			<PSteps>
+				<OwnerName>$it.ownerName</OwnerName>
+				<FinishDate>$it.pStep.finishDate</FinishDate>
+			</PSteps>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<CApprSize>$cApprList.size()</CApprSize>
+		<gsp:scriptlet>cApprList.each {</gsp:scriptlet>
+			<CAppr>
+				<ApprovalDecisionDesc>$it.approvalDecisionDesc</ApprovalDecisionDesc>
+				<ApprovalName>$it.approvalName</ApprovalName>
+				<ApprovalDate>$it.appr.approvalDate</ApprovalDate>
+			</CAppr>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<PApprSize>$pApprList.size()</PApprSize>
+		<gsp:scriptlet>pApprList.each {</gsp:scriptlet>
+			<PAppr>
+				<ApprovalName>$it.approvalName</ApprovalName>
+				<ApprovalDate>$it.appr.approvalDate</ApprovalDate>
+			</PAppr>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<MaintLatest>$maintLatest</MaintLatest>
+		<CheckerLatest>$checkerLatest</CheckerLatest>
+		<AuthoriserLatest>$authoriserLatest</AuthoriserLatest>
+		<PostMaintName>$postMaintName</PostMaintName>
+		<PostAuthName>$postAuthName</PostAuthName>
+		
+		<LosaDisbIBGSize>$losaDisbIBG.size()</LosaDisbIBGSize>
+		<PaymentModeIBG>$paymentModeDescIBG</PaymentModeIBG>
+		<PaymentModeInt>$paymentModeDescInt</PaymentModeInt>
+		<PaymentModeAdv>$paymentModeDescAdv</PaymentModeAdv>
+		<PaymentModeSus>$paymentModeDescSus</PaymentModeSus>
+		<gsp:scriptlet>losaDisbIBG.each {</gsp:scriptlet>
+			<DisbIBG>
+				<BeneName>$it.ibg.beneficiaryName</BeneName>
+				<BeneAcctNo>$it.ibg.beneficiaryAcctNo</BeneAcctNo>
+				<BeneBank>$it.beneBankDesc</BeneBank>
+				<IBGRefNo>$it.ibg.ibgRefNo</IBGRefNo>
+				<PaymentAmount>$it.ibg.ibgAmount</PaymentAmount>
+				<OtherPaymentDtl>$it.ibg.otherPaymentDtl</OtherPaymentDtl>
+				<EffectiveDate>$it.ibg.effectiveDate</EffectiveDate>
+			</DisbIBG>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<DisbExist>$disbExist</DisbExist>
+		<LosaDisbIntTransferSize>$losaDisbIntTransfer.size()</LosaDisbIntTransferSize>
+		<gsp:scriptlet>losaDisbIntTransfer.each {</gsp:scriptlet>
+			<DisbIntTransfer>
+				<PayeeName>$it.intT.toAccountName</PayeeName>
+				<ToAccNo>$it.intT.toAccountNo</ToAccNo>
+				<RecipientRefNo1>$it.intT.recipientRefNo1</RecipientRefNo1>
+				<PaymentAmount>$it.intT.transferAmount</PaymentAmount>
+				<OtherPaymentDtl>$it.intT.otherPaymentDtl</OtherPaymentDtl>
+				<EffectiveDate>$it.intT.effectiveDate</EffectiveDate>
+			</DisbIntTransfer>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<LosaDisbAdviceSize>$losaDisbAdvice.size()</LosaDisbAdviceSize>
+		<gsp:scriptlet>losaDisbAdvice.each {</gsp:scriptlet>
+			<DisbAdvice>
+				<GlAccNoDesc>$it.glAccNoDesc</GlAccNoDesc>
+				<PaymentAmount>$it.adv.adviceAmount</PaymentAmount>
+				<OtherPaymentDtl>$it.adv.otherPaymentDtl</OtherPaymentDtl>
+				<EffectiveDate>$it.adv.effectiveDate</EffectiveDate>
+			</DisbAdvice>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<gsp:scriptlet>if (losaDisbPayOff !=null){</gsp:scriptlet>
+			<IsPayOff>$isPayOff</IsPayOff>
+			<PayOffAmount>$payoffAmount</PayOffAmount>
+			<ContAcctNo>$contAcctNo</ContAcctNo>
+			<ContAcctName>$contAcctName</ContAcctName>
+			<GLAccNoDesc>$glAccNoDesc</GLAccNoDesc>
+			<PayOffDate>$payOffDate</PayOffDate>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<LosaDisbSuspendSize>$losaDisbSuspend.size()</LosaDisbSuspendSize>
+		<gsp:scriptlet>losaDisbSuspend.each {</gsp:scriptlet>
+			<DisbSuspend>
+				<GlAccNoDesc>$it.sus.suspendAcctNo</GlAccNoDesc>
+				<PaymentAmount>$it.sus.suspendAmount</PaymentAmount>
+				<Remarks>$it.sus.remark</Remarks>
+				<EffectiveDate>$it.sus.effectiveDate</EffectiveDate>
+			</DisbSuspend>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		
+		<SecAuditLogSize>$secAuditLog.size()</SecAuditLogSize>
+		<gsp:scriptlet>secAuditLog.each {</gsp:scriptlet>
+			<SecAuditLogs>
+				<ModifiedBy>$it.dtl.comp_id.secAuditLogHdr.modifiedBy</ModifiedBy>
+				<ModifiedDt>$it.dtl.comp_id.secAuditLogHdr.modifiedDt</ModifiedDt>
+				<FieldName>$it.dtl.comp_id.fieldName</FieldName>
+				<OldValue>$it.oldValueDesc</OldValue>
+				<NewValue>$it.newValueDesc</NewValue>
+			</SecAuditLogs>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>

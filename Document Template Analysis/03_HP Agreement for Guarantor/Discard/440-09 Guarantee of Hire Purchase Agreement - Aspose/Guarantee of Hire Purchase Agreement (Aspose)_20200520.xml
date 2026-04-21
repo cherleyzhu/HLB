@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LTRS xmlns:gsp="http://groovy.codehaus.org/2005/gsp">
+	<LTR>
+		<BarcodeImage>$BarcodeImage</BarcodeImage>
+		<gsp:scriptlet>if (DocExist == "Y"){</gsp:scriptlet>
+			<docT0>$docT0</docT0>
+			<docT2>$docT2</docT2>
+		<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>GuarantorList.each {</gsp:scriptlet>
+			<gsp:scriptlet>if (it.losaCust.appJointT == "GU"){</gsp:scriptlet>
+				<ApplicantList>
+					<Citizen>$it.Citizen</Citizen>
+					<FullName>$it.losaCust.fullName</FullName>
+					<CustID1>$it.losaCust.id1</CustID1>
+					<LoanAccountNo>$LoanAccountNo</LoanAccountNo>
+					<PrimaryCustMailAddrDtl>$PrimaryCustMailAddrDtl</PrimaryCustMailAddrDtl>
+					<AppRefNo>$AppRefNo</AppRefNo>
+					<ApprCount>$ApprCount</ApprCount>
+					<gsp:scriptlet>losaCustList.each {</gsp:scriptlet>
+						<gsp:scriptlet>if (it.appJointT == "P"){</gsp:scriptlet>
+							<PriApplicantList>
+								<FullName>$it.fullName</FullName>
+							</PriApplicantList>
+						<gsp:scriptlet>}</gsp:scriptlet>
+					<gsp:scriptlet>}</gsp:scriptlet>
+				</ApplicantList>
+			<gsp:scriptlet>}</gsp:scriptlet>
+		<gsp:scriptlet>}</gsp:scriptlet>
+	</LTR>
+</LTRS>
